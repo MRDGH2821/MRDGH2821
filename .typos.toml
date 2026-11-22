@@ -1,3 +1,8 @@
+[default]
+[default.extend-words]
+UE = "UE"
+canva = "canva"
+
 [files]
 # tombi: format.rules.array-values-order = "ascending"
 extend-exclude = [
