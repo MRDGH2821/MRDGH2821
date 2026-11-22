@@ -1,4 +1,6 @@
 {
+  "name": "mrdgh2821",
+  "version": "0.0.0",
   "private": true,
   "author": {
     "name": "MRDGH2821",
@@ -6,15 +8,16 @@
   },
   "scripts": {
     "clock": "helpers/converter/clock.js",
+    "fmt": "bun fmt",
     "game-line-transformer": "helpers/line-transformer/game-line-transformer.js",
     "game-lines-transformer": "helpers/line-transformer/game-lines-transformer.js",
     "refactor-markdown-links": "helpers/refactor-markdown-links.js"
   },
-  "dependencies": {},
   "devDependencies": {
-    "@prettier/plugin-xml": "^3.4.2",
-    "prettier-plugin-ini": "^1.3.0",
-    "prettier-plugin-sh": "^0.18.1",
-    "prettier-plugin-toml": "^2.0.6"
-  }
+    "@types/bun": "^1.4.4"
+  },
+  "engines": {
+    "bun": "^1.4.4"
+  },
+  "engineStrict": true
 }
