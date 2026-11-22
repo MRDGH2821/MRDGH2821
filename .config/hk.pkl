@@ -106,6 +106,10 @@ local text_linters = new Group {
       fix = "smt --in-place {{files}}"
       types = List("markdown")
     }
+    ["refactor-game-links"] {
+      fix = "bun refactor-markdown-links {{files}}"
+      glob = "miscellaneous/game.md"
+    }
   }
 }
 

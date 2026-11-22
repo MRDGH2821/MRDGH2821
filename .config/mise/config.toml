@@ -28,6 +28,10 @@ run = ["hk fix --all"]
 interactive = true
 run = ["bun install"]
 
+[tasks.refactor-game-links]
+run = "bun refactor-markdown-links miscellaneous/game.md"
+sources = ["miscellaneous/game.md"]
+
 [tools]
 "aqua:google/keep-sorted" = "0.11.0"
 "aqua:owenlamont/ryl" = "0.29.0"
