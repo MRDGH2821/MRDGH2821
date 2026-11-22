@@ -1,9 +1,6 @@
 const http = require("http");
 const https = require("https");
-/**
- *
- * @param {string} store
- */
+/** @param {string} store */
 function storeMatch(store) {
   switch (true) {
     case store.includes(".steampower"):
@@ -21,10 +18,7 @@ function storeMatch(store) {
   }
 }
 
-/**
- *
- * @param {string} line
- */
+/** @param {string} line */
 function completedGamesPropsExtractor(line) {
   const regex = /\|\s*\[(.*?)\]\((.*?)\)\s*\|\s*(.*?)\s*\|\s*(.*?)\s*\|/;
   const match = line.match(regex);
@@ -34,9 +28,8 @@ function completedGamesPropsExtractor(line) {
     const mainCampaign = match[3];
     const dlc = match[4];
     /**
-     *
      * @param {string} finalURL
-     * @returns string
+     * @returns String
      */
     const newLineFormatter = (finalURL) =>
       `| ${gameName} | [${storeMatch(
@@ -50,10 +43,7 @@ function completedGamesPropsExtractor(line) {
   }
 }
 
-/**
- *
- * @param {string} line
- */
+/** @param {string} line */
 function backlogPropsExtractor(line) {
   const match = line.match(
     /\|\s*(.*)\s*\|\s*(\[.*\]\(https.*\))\s*\|\s*(.*)\s*\|/
@@ -73,10 +63,7 @@ function backlogPropsExtractor(line) {
   }
 }
 
-/**
- *
- * @param {string} line
- */
+/** @param {string} line */
 function unofficialPropsExtractor(line) {
   const match = line.match(
     /\|\s*(.*)\s*\|\s*(\[.*\]\(https.*\))\s*\|\s*(.*)\s*\|/u
@@ -102,8 +89,9 @@ function unofficialPropsExtractor(line) {
 
 /**
  * Converts Notation line to a markdown table row
+ *
  * @param {string} line A line in the format of `- [emoji] text`
- * @returns string
+ * @returns String
  */
 function notationToTable(line) {
   const match = line.match(/-\s(.{1,4})\s(.*)/);
@@ -116,7 +104,6 @@ function notationToTable(line) {
 }
 
 /**
- *
  * @param {string} link
  * @returns Promise<string>
  */

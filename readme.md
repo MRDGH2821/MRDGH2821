@@ -10,7 +10,7 @@
 Here are some ideas to get you started:
 -->
 
-- 🔭 ~~I’m currently working on 2D Side-scroller UE4 project~~ _Put on pause until further notice_
+- 🔭 ~~I'm currently working on 2D Side-scroller UE4 project~~ _Put on pause until further notice_
 - 📫 [How to reach me? Click me!](myself-on-internet.md)
 - ⚡ Fun fact: I am equally interested in making & playing [games!](./miscellaneous/game.md)
 - 🌐 Here's some nice stuff I [found](nice-stuff-on-internet.md) on internet

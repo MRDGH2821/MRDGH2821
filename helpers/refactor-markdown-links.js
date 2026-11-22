@@ -7,6 +7,7 @@
  * links [text][ref-id] with link definitions at the bottom of the file.
  *
  * The script generates meaningful IDs based on context:
+ *
  * - For game tables: uses game name + store name
  * - For other links: uses descriptive text
  *
@@ -79,6 +80,7 @@ const gameAbbreviations = {
 
 /**
  * Extract store name from URL
+ *
  * @param {string} url - The URL
  * @returns {string} - Store abbreviation
  */
@@ -122,6 +124,7 @@ function extractStoreFromUrl(url) {
 
 /**
  * Create abbreviated game name
+ *
  * @param {string} gameName - The full game name
  * @returns {string} - Abbreviated name
  */
@@ -169,6 +172,7 @@ function abbreviateGameName(gameName) {
 
 /**
  * Generate a meaningful link ID
+ *
  * @param {string} text - The link text
  * @param {string} url - The URL
  * @param {string} context - The line context (for detecting game names)

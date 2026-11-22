@@ -12,6 +12,7 @@ const args = process.argv.slice(2); // Get CLI arguments excluding the first two
 
 /**
  * Helper function to format total minutes into HHH:MM format.
+ *
  * @param {number} totalMinutes - The total minutes to format.
  * @returns {string} - The formatted time string in HHH:MM format.
  */
@@ -25,6 +26,7 @@ function formatMinutesToClock(totalMinutes) {
 
 /**
  * Core logic to convert duration to clock format.
+ *
  * @param {string} input - The input duration string.
  * @returns {string} - The formatted time string.
  */
@@ -62,9 +64,7 @@ function convertDurationToClockFormat(input) {
     return formatMinutesToClock(totalMinutes);
   }
 }
-/**
- * Asks for duration and converts it using the core logic.
- */
+/** Asks for duration and converts it using the core logic. */
 function interactiveConverter() {
   if (args.length > 0) {
     return;
