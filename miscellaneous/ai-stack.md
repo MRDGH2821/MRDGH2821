@@ -2,6 +2,8 @@
 
 I have multiple tools which I use.
 
+My up-to-date template repo with all AI plugins I use is here - [copier-mr-mise](https://github.com/MRDGH2821/copier-mr-mise)
+
 ## Tools
 
 ### Main
