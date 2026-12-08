@@ -8,7 +8,6 @@
   },
   "scripts": {
     "clock": "helpers/converter/clock.js",
-    "fmt": "bun fmt",
     "game-line-transformer": "helpers/line-transformer/game-line-transformer.js",
     "game-lines-transformer": "helpers/line-transformer/game-lines-transformer.js",
     "refactor-markdown-links": "helpers/refactor-markdown-links.js"
