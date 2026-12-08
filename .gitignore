@@ -32,6 +32,7 @@ opencode.json
 .git
 .jekyll-cache
 .jekyll-metadata
+.out/
 .pre-commit-config.yaml
 .sass-cache
 .svn

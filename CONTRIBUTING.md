@@ -36,13 +36,13 @@ mise install
 mise run prepare
 ```
 
-Read `.config/mise/config.toml` before trusting it. Installation runs the
-configured tool hooks.
+Read `.config/mise/config.toml` and `.config/mise/conf.d/` before trusting
+them. Installation runs the configured tool hooks.
 The `prepare` task installs the package dependencies with Bun.
 The tool installation also configures Git hooks with hk.
 
-If `capabilities.yaml` exists and you need the project skills or MCP tools, run
-`mise run ai-setup`. Restart the agent session after installation.
+If `.config/capa/config.toml` exists and you need the project skills or MCP
+tools, run `mise run ai-setup`. Restart the agent session after installation.
 If `AGENTS.md` exists, read it before using an AI agent on this project.
 
 ## Branch naming strategy
